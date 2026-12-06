@@ -8,7 +8,7 @@
 
 <table>
   <tr>
-    <td align="center"><img src="docs/images/originalimage.png" width="220" alt="Upload Image"><br><b>Home</b></td>
+    <td align="center"><img src="docs/images/originalimage.png" width="220" alt="Upload Image from local device"><br><b>Home</b></td>
     <td align="center"><img src="docs/images/segmentation.png" width="220" alt="Segmentation result with overlay slider"><br><b>Segmentation + overlay slider</b></td>
     <td align="center"><img src="docs/images/gradcam.png" width="220" alt="Grad-CAM heat map"><br><b>Grad-CAM heat map</b></td>
     <td align="center"><img src="docs/images/radiomics.png" width="220" alt="Radiomic features"><br><b>Radiomic features</b></td>
