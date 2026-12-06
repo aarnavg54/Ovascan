@@ -2,7 +2,7 @@
 
 **OvaScan** is an iOS app for exploring ovarian tumor ultrasound images with machine learning. Pick an image, run an on-device segmentation model, adjust the overlay, and review a Grad-CAM heat map and quantitative radiomic features, all in one SwiftUI app.
 
-> ⚠️ **Research and educational use only.** OvaScan is an assistive prototype, not a diagnostic device, and has not been clinically validated. Results must not be used to make medical decisions.
+> **Research and educational use only.** OvaScan is an assistive prototype, not a diagnostic device, and has not been clinically validated. Results must not be used to make medical decisions.
 
 ## Screenshots
 
@@ -121,14 +121,14 @@ The app expects a local HTTP service with two JSON endpoints:
 
 ## Tech stack
 
-<img src="https://img.shields.io/badge/Swift-FA7343?style=for-the-badge&logo=swift&logoColor=white">
-<img src="https://img.shields.io/badge/SwiftUI-0D96F6?style=for-the-badge&logo=swift&logoColor=white">
-<img src="https://img.shields.io/badge/Core%20ML-34AADC?style=for-the-badge&logo=apple&logoColor=white">
-<img src="https://img.shields.io/badge/MapKit-000000?style=for-the-badge&logo=apple&logoColor=white">
-<img src="https://img.shields.io/badge/iOS%2016%2B-000000?style=for-the-badge&logo=ios&logoColor=white">
-<img src="https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&logo=xcode&logoColor=white">
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white">
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
+<p>
+<img src="https://img.shields.io/badge/Swift-FA7343?style=for-the-badge&logo=swift&logoColor=white" height="26">
+<img src="https://img.shields.io/badge/SwiftUI-0D96F6?style=for-the-badge&logo=swift&logoColor=white" height="26">
+<img src="https://img.shields.io/badge/Core%20ML-34AADC?style=for-the-badge&logo=apple&logoColor=white" height="26">
+<img src="https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&logo=xcode&logoColor=white" height="26">
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" height="26">
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" height="26">
+</p>
 
 Models were converted from PyTorch to Core ML with `coremltools`; the app also uses PhotosUI and URLSession.
 
