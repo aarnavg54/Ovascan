@@ -2,13 +2,13 @@
 
 **OvaScan** is an iOS app for exploring ovarian tumor ultrasound images with machine learning. Pick an image, run an on-device segmentation model, adjust the overlay, and review a Grad-CAM heat map and quantitative radiomic features, all in one SwiftUI app.
 
-> ⚠️ **Research and educational use only.** OvaScan is an assistive prototype, not a diagnostic device, and has not been clinically validated. Results must not be used to make medical decisions.
+> **Research and educational use only.** OvaScan is an assistive prototype, not a diagnostic device, and has not been clinically validated. Results must not be used to make medical decisions.
 
 ## Screenshots
 
 <table>
   <tr>
-    <td align="center"><img src="docs/images/home.png" width="220" alt="Home screen"><br><b>Home</b></td>
+    <td align="center"><img src="docs/images/originalimage.png" width="220" alt="Upload Image"><br><b>Home</b></td>
     <td align="center"><img src="docs/images/segmentation.png" width="220" alt="Segmentation result with overlay slider"><br><b>Segmentation + overlay slider</b></td>
     <td align="center"><img src="docs/images/gradcam.png" width="220" alt="Grad-CAM heat map"><br><b>Grad-CAM heat map</b></td>
     <td align="center"><img src="docs/images/radiomics.png" width="220" alt="Radiomic features"><br><b>Radiomic features</b></td>
